@@ -7,7 +7,7 @@ categories:
   - "Company news"
   - "Sustainability"
 coverImage: "torvald-klaveness-20162026-digitalization-decarbonization-and-re-definition.webp"
-coverAlt: ""
+coverAlt: "Aerial view of a red bulk carrier at sea with a digital data overlay"
 ---
 
 *Part 8 of an 8-part story through the decades to mark our 80th anniversary*
