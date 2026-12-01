@@ -32,6 +32,10 @@ Klaveness will keep building its business in this area and is backing trading ef
 
 The study draws on Klaveness's own voyage data and experience, and open external sources led by Cardo Partners, an independent advisor.  A methodology note and further detail on the individual inefficiency drivers are available in the **Trading Efficiency Report** or on request.
 
+To request a copy of the report, please fill out the form on our website from the link below.
+
+[Request the Trading Efficiency Report](/strategy/trading-efficiency-report)
+
 **About Torvald Klaveness**
 
 *Torvald Klaveness is a pioneering shipping group with 80 years of experience and a vision to improve the nature of shipping.  Through its portfolio companies, Klaveness helps customers move cargo more efficiently by combining maritime expertise, innovative shipping solutions, and digital capabilities. Together, these solutions increase trading efficiency and support more resilient, decarbonized, and cost-effective seaborne supply chains.*
