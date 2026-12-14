@@ -34,7 +34,7 @@ The study draws on Klaveness's own voyage data and experience, and open external
 
 To request a copy of the report, please fill out the form on our website from the link below.
 
-[Request the Trading Efficiency Report](/strategy/trading-efficiency-report)
+[Request the Trading Efficiency Report](/trading-efficiency/report)
 
 **About Torvald Klaveness**
 
