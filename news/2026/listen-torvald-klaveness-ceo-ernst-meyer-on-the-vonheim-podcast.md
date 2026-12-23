@@ -7,6 +7,8 @@ categories:
   - "Company news"
 coverImage: "listen-torvald-klaveness-ceo-ernst-meyer-on-the-vonheim-podcast.webp"
 coverAlt: "Ernst Meyer seated at a wooden table with the podcast host during the recording"
+# Thumbnail only: the article opens with the YouTube video.
+coverInArticle: false
 ---
 
 Torvald Klaveness President and CEO Ernst Meyer recently joined [Vonheim](https://open.spotify.com/show/383v8J2xwENOjjDOxU2tto) for an hour-long conversation about shipping markets, innovation, and the future of the maritime industry.

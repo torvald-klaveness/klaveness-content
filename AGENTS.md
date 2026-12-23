@@ -38,7 +38,7 @@ coverCaption: "Image: Vessel loading in Cam Pha, Vietnam"
 - `slug`, `title`, `publishedAt` (YYYY-MM-DD) are required. `slug` must match the file name.
 - `description`: plain text, about 90–220 characters.
 - `categories`: one to three of the Newsroom filters, spelled exactly: `Klaveness Dry Bulk`, `Baumarine`, `KCC`, `Klaveness Digital`, `Klaveness Finance`, `Company news`, `Sustainability`, `People & careers`. A new name creates a new filter, so only add one when the user asks.
-- `coverImage`: file name next to the article. `coverAlt` describes the photo for people who cannot see it; `coverCaption` (optional) is shown under it.
+- `coverImage`: file name next to the article. `coverAlt` describes the photo for people who cannot see it; `coverCaption` (optional) is shown under it. Add `coverInArticle: false` when the cover should only be the Newsroom thumbnail, for example when the article opens with a video.
 - `draft: true` keeps an article off the live site (it still shows in a local preview).
 - Newest `publishedAt` comes first on the site and the homepage shows the latest three.
 
